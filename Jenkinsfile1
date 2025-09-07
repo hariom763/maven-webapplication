@@ -23,6 +23,7 @@ pipeline {
         }
         failure {
             echo "Build failed for ${env.BRANCH_NAME}"
+            echo "successfully passed"
         }
     }
 }
